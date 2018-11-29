@@ -8,7 +8,7 @@ pip3 install youtube_dl
 
 pip3 install pafy
 
-git clone https://gitpip3 install html5lib
+git clone git@github.com:22view/salf.git
 
 pip3 install wikipedia
 
@@ -18,8 +18,8 @@ pip3 install youtube_dl
 
 pip3 install pafy
 
-git clone https://github.com/NIGHTBATv1/55555
+git clone git@github.com:22view/salf.git
 
 Ls
-Cd 55555
+Cd 22view
   python3 pi.py
