@@ -8,8 +8,7 @@ pip3 install youtube_dl
 
 pip3 install pafy
 
-git clone git@github.com:22view/salf.git
-
+git clone https://github.com/22view/salf.git
 pip3 install wikipedia
 
 pip3 install goslate
@@ -18,7 +17,7 @@ pip3 install youtube_dl
 
 pip3 install pafy
 
-git clone git@github.com:22view/salf.git
+git clone https://github.com/22view/salf.git
 
 Ls
 Cd 22view
